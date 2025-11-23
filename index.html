@@ -1,0 +1,54 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MCQ Test</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .progress-container {
+      width: 100%;
+      background-color: #eee;
+      border-radius: 20px;
+      height: 10px;
+      margin-bottom: 20px;
+    }
+    .progress-bar-custom {
+      height: 10px;
+      background-color: #038323;
+      border-radius: 20px;
+      width: 0%;
+      transition: width 0.3s ease;
+    }
+    h1{
+        text-align: center;
+        color: blue;
+    }
+    
+  </style>
+</head>
+<h1>MADE BY ALI HYDER</h1>
+<body class="bg-light p-4" >
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-md-8">
+        <div class="card shadow-lg">
+          <div class="card-body">
+            <h2 class="text-center mb-4">MCQ Test</h2><!-- Progress Line -->
+        <div class="progress-container">
+          <div id="progressBar" class="progress-bar-custom"></div>
+        </div>
+
+        <h4 id="questionText"></h4>
+        <ul class="list-group my-3" id="optionsList"></ul>
+
+        <button class="btn btn-success w-100" id="nextBtn">Next</button>
+        <h3 class="text-center mt-3" id="scoreText"></h3>
+      </div>
+    </div>
+  </div>
+</div>
+
+  </div>
+  <script src="./mcqs.js"></script>
+</body>
+</html>
